@@ -1,0 +1,8 @@
+Le site charge les visuels directement depuis leurs sources en ligne :
+- Pochette : Spotify CDN
+- Capture vidéo : miniature YouTube
+- Photographie d'ambiance : Unsplash
+
+Une connexion Internet est nécessaire pour afficher ces images, Google Fonts,
+Ionicons et la vidéo intégrée. Le dossier images est conservé pour permettre
+d'ajouter facilement des images locales si nécessaire.
